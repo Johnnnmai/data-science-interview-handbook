@@ -49,4 +49,4 @@ The biggest shift: in academia, the paper is the deliverable. In industry, the b
 
 You have the deepest statistical understanding of any career transition path. When a product team needs a properly designed experiment, when a causal inference problem requires careful methodology, when a model's assumptions need rigorous validation - you are the person they need. Most industry data scientists learned statistics informally. Your formal training is a permanent advantage.
 
-For a structured approach to DS interviews, check out [The 0→1 Data Scientist Interview Playbook](https://valenx.org/books/ds).
+For a structured approach to DS interviews, check out [The 0→1 Data Scientist Interview Playbook](https://www.amazon.com/dp/B0H1NWZB2R).

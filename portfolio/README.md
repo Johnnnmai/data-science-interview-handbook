@@ -124,4 +124,4 @@ Project ideas that impress in interviews:
 
 Build 5-6 focused projects rather than one massive analysis. Spend 1-2 weeks on each. Cover different competencies: one on EDA, one on experimentation, one on ML modeling, one on SQL, one on causal inference.
 
-For more on structuring DS portfolio projects, see [The 0→1 Data Scientist Interview Playbook](https://valenx.org/books/ds).
+For more on structuring DS portfolio projects, see [The 0→1 Data Scientist Interview Playbook](https://www.amazon.com/dp/B0H1NWZB2R).

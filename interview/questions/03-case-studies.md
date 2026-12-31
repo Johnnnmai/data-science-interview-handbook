@@ -151,7 +151,7 @@ Common mistakes:
 - Being too vague. "I would look at the data" is not a useful answer. Specify which data, which metrics, which comparisons
 - Not considering practical constraints. Data availability, sample size, timeline, organizational buy-in for recommendations
 
-For a structured deep-dive with 200+ real DS case studies, check out [The 0-1 Data Scientist Interview Playbook](https://valenx.org/books/ds).
+For a structured deep-dive with 200+ real DS case studies, check out [The 0-1 Data Scientist Interview Playbook](https://www.amazon.com/dp/B0H1NWZB2R).
 
 
 ## Sources

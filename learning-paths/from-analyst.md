@@ -48,4 +48,4 @@ You can start doing data science work at your current job by taking on more anal
 
 You understand the business problems that data science exists to solve. Many data scientists coming from academic backgrounds struggle to connect their work to business impact. You already think in terms of metrics, KPIs, and stakeholder needs. That perspective is permanently valuable.
 
-For a structured approach to DS interviews, check out [The 0→1 Data Scientist Interview Playbook](https://valenx.org/books/ds).
+For a structured approach to DS interviews, check out [The 0→1 Data Scientist Interview Playbook](https://www.amazon.com/dp/B0H1NWZB2R).

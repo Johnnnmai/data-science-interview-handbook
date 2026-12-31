@@ -143,7 +143,7 @@ Several patterns emerged from analyzing these processes:
 - Take-home projects are more common. About 35.0% of DS roles include a take-home vs roughly 20.0% for SWE roles
 
 
-For a structured deep-dive with 200+ real DS interview examples, check out [The 0-1 Data Scientist Interview Playbook](https://valenx.org/books/ds).
+For a structured deep-dive with 200+ real DS interview examples, check out [The 0-1 Data Scientist Interview Playbook](https://www.amazon.com/dp/B0H1NWZB2R).
 
 
 ## Sources

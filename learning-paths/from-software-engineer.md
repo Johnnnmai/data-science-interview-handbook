@@ -49,4 +49,4 @@ The shift is from "make the code work correctly" to "make the model work well en
 
 You can close the production gap that most data scientists struggle with. Deploying models, writing clean code, building reproducible pipelines, and working with MLEs - these are skills that non-engineering data scientists spend years developing. Engineering teams trust you faster because you speak their language.
 
-For a structured approach to DS interviews, check out [The 0→1 Data Scientist Interview Playbook](https://valenx.org/books/ds).
+For a structured approach to DS interviews, check out [The 0→1 Data Scientist Interview Playbook](https://www.amazon.com/dp/B0H1NWZB2R).

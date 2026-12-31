@@ -7,7 +7,7 @@
 
 The DS hiring landscape blends statistical reasoning with coding skills and business thinking. By examining real candidate experiences from Reddit and X, this session prepares participants for the DS screening reality.
 
-For a comprehensive breakdown of DS interview formats, question banks, and preparation strategies, see [The 0→1 Data Scientist Interview Playbook](https://valenx.org/books/ds).
+For a comprehensive breakdown of DS interview formats, question banks, and preparation strategies, see [The 0→1 Data Scientist Interview Playbook](https://www.amazon.com/dp/B0H1NWZB2R).
 
 ## Topics Covered
 

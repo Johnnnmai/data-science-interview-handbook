@@ -46,7 +46,7 @@ From 50+ DS interviews at top companies: [^interviewquery-ds]
 
 The 90/10 rule: 90% of interview success comes from prior career decisions - projects, publications, company experience, analytical depth you have built. Only 10% is application strategy, networking, and negotiation.
 
-For a structured deep-dive with 200+ real interview examples, check out [The 0-1 Data Scientist Interview Playbook](https://valenx.org/books/ds).
+For a structured deep-dive with 200+ real interview examples, check out [The 0-1 Data Scientist Interview Playbook](https://www.amazon.com/dp/B0H1NWZB2R).
 
 
 ## Portfolio Strategy
