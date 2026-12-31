@@ -1,5 +1,5 @@
 
-> 📥 **Free by email, no checkout:** [AI Engineer Interview Cheat Sheet (12 ML/LLM questions with model answers, 4-page PDF)](https://valenx.org/bonus?m=aie-cheatsheet&utm_source=github&utm_medium=readme&utm_campaign=vm1126&utm_content=data-science-interview-handbook). Instant download, one confirm email, unsubscribe anytime.
+> 📥 **Free ($0):** [AI Engineer Interview Cheat Sheet (12 ML/LLM questions with model answers, 4-page PDF)](https://sirjohnnymai.gumroad.com/l/ai-engineer-interview-cheat-sheet-free?utm_source=github&utm_medium=readme&utm_campaign=direct_1231&utm_content=data-science-interview-handbook). Leave the price at $0 and enter your email; the PDF is ready right away. You may get a few follow-up emails and can unsubscribe any time.
 <p align="center">
   <h1 align="center">Data Science Interview Field Guide</h1>
   <p align="center">
@@ -8,7 +8,7 @@
   </p>
 </p>
 
-<p align="center"><strong>Free:</strong> <a href="https://johnnnmai.github.io/ai-engineer-interview-questions/answer-check/?utm_source=github&utm_medium=readme&utm_campaign=data-science-interview-handbook">Check your interview answer</a> &nbsp;|&nbsp; <strong>Weekly drill packs:</strong> <a href="https://valenx.org/go/pass-y?utm_source=github&utm_campaign=data-science-interview-handbook&utm_content=readme">Valenx Pass</a>, $79/yr, a new drill pack every Monday, cancel anytime.</p>
+<p align="center"><strong>Free:</strong> <a href="https://johnnnmai.github.io/ai-engineer-interview-questions/answer-check/?utm_source=github&utm_medium=readme&utm_campaign=data-science-interview-handbook">Check your interview answer</a> &nbsp;|&nbsp; <strong>Full kit:</strong> <a href="https://sirjohnnymai.gumroad.com/l/ai-engineer-interview-kit-2026?utm_source=github&utm_medium=readme&utm_campaign=direct_1231&utm_content=data-science-interview-handbook">AI Engineer Interview Kit</a>, $19.99</p>
 
 <p align="center">
   <a href="https://github.com/Johnnnmai/data-science-interview-handbook/stargazers"><img src="https://img.shields.io/github/stars/Johnnnmai/data-science-interview-handbook?style=social" alt="GitHub Stars"></a>
@@ -33,15 +33,15 @@ Everything here is based on real data: 1,950+ actual job descriptions, real inte
 
 This repo exists to become the go-to resource for data science careers - role analysis, interview questions, career transition paths, portfolio strategy, and curated resources. All in one place. All backed by data.
 
-Star this repo to keep an eye on updates. Visit [valenx.org](https://valenx.org/?utm_source=github&utm_medium=readme&utm_content=data-science-interview-handbook_L34) for more data science career resources.
+Star this repo to keep an eye on updates. Interview guides and free cheat sheets are on [our Gumroad page](https://sirjohnnymai.gumroad.com/?utm_source=github&utm_medium=readme&utm_campaign=direct_1231&utm_content=data-science-interview-handbook).
 
 ---
 
 ### Sponsored by
 
-[The 0→1 Data Scientist Interview Playbook](https://valenx.org/books/ds?utm_source=github&utm_medium=readme&utm_content=data-science-interview-handbook_L40) - A Practical System for FAANG Data Science Interviews. Built from 200+ real DS interview loops at Google, Amazon, Meta, Apple.
+[The 0→1 Data Scientist Interview Playbook](https://www.amazon.com/dp/B0H1NWZB2R) - A Practical System for FAANG Data Science Interviews. Built from 200+ real DS interview loops at Google, Amazon, Meta, Apple.
 
-<a href="https://valenx.org/books/ds?utm_source=github&utm_medium=readme&utm_content=data-science-interview-handbook_L42"><img src="https://img.shields.io/badge/Amazon_Kindle-$9.99-orange?style=for-the-badge&logo=amazon" alt="Get on Amazon"></a> <a href="https://www.amazon.com/dp/B0H1NWZB2R"><img src="https://img.shields.io/badge/Free_with-Kindle_Unlimited-blue?style=for-the-badge&logo=amazon" alt="Free with KU"></a>
+<a href="https://www.amazon.com/dp/B0H1NWZB2R"><img src="https://img.shields.io/badge/Amazon_Kindle-$9.99-orange?style=for-the-badge&logo=amazon" alt="Get on Amazon"></a> <a href="https://www.amazon.com/dp/B0H1NWZB2R"><img src="https://img.shields.io/badge/Free_with-Kindle_Unlimited-blue?style=for-the-badge&logo=amazon" alt="Free with KU"></a>
 
 ---
 
@@ -182,7 +182,7 @@ MIT License - see [LICENSE](LICENSE) for details.
 ---
 
 <p align="center">
-  <a href="https://valenx.org/books/ds?utm_source=github&utm_medium=readme&utm_content=data-science-interview-handbook_L183">The 0→1 Data Scientist Interview Playbook</a>
+  <a href="https://www.amazon.com/dp/B0H1NWZB2R">The 0→1 Data Scientist Interview Playbook</a>
   <br/><br/>
   If this helped, <a href="https://github.com/Johnnnmai/data-science-interview-handbook/stargazers">leave a star</a>
 </p>

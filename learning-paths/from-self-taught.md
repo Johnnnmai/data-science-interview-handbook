@@ -61,4 +61,4 @@ The challenge is structure and consistency. Without a curriculum to follow, self
 
 Self-taught data scientists demonstrate grit, self-direction, and genuine interest in the field. These are traits that hiring managers value. Your portfolio is your resume - make every project count. And because you chose this path voluntarily, you often have stronger motivation and curiosity than candidates who fell into data science by default.
 
-For a structured approach to DS interviews, check out [The 0→1 Data Scientist Interview Playbook](https://valenx.org/books/ds).
+For a structured approach to DS interviews, check out [The 0→1 Data Scientist Interview Playbook](https://www.amazon.com/dp/B0H1NWZB2R).

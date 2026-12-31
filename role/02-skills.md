@@ -193,4 +193,4 @@ Top domain skills:
 - Communication - data storytelling, dashboard design, stakeholder management
 - Production - model deployment basics, monitoring, feature engineering at scale
 
-For a structured learning path with real DS interview questions, statistical frameworks, and salary data, see [The 0→1 Data Scientist Interview Playbook](https://valenx.org/books/ds).
+For a structured learning path with real DS interview questions, statistical frameworks, and salary data, see [The 0→1 Data Scientist Interview Playbook](https://www.amazon.com/dp/B0H1NWZB2R).

@@ -13,4 +13,4 @@ Take-home analysis projects are where your ability to do end-to-end data science
 2. Implementation discussion - deconstructing real-world assignment prompts and analyzing effective analytical approaches with trade-offs
 3. End-to-end data analysis - building a complete solution covering data exploration, statistical testing, modeling, and business recommendations
 
-Practice resource: [The 0→1 Data Scientist Interview Playbook](https://valenx.org/books/ds) includes a full chapter on take-home project execution with real examples, evaluation rubrics, and common pitfalls that cost candidates offers.
+Practice resource: [The 0→1 Data Scientist Interview Playbook](https://www.amazon.com/dp/B0H1NWZB2R) includes a full chapter on take-home project execution with real examples, evaluation rubrics, and common pitfalls that cost candidates offers.

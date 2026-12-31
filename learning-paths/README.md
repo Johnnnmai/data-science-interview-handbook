@@ -2,7 +2,7 @@
 
 What to learn and in what order, based on skill demand from 1,350+ DS job descriptions and real hiring data across FAANG, growth-stage, and Series A companies.
 
-For a structured deep-dive with real interview examples, check out [The 0→1 Data Scientist Interview Playbook](https://valenx.org/books/ds).
+For a structured deep-dive with real interview examples, check out [The 0→1 Data Scientist Interview Playbook](https://www.amazon.com/dp/B0H1NWZB2R).
 
 
 ## Core Skills

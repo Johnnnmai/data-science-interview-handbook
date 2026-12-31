@@ -51,4 +51,4 @@ The technical gap is real but manageable. Python, SQL, and statistics are learna
 
 You can connect data science work to business outcomes. When a data scientist says "the model has 0.85 AUC," you can translate that into "this saves $2M annually in fraud losses." That translation skill is rare and valuable, especially at companies where data science teams struggle to demonstrate business impact.
 
-For a structured approach to DS interviews, check out [The 0→1 Data Scientist Interview Playbook](https://valenx.org/books/ds).
+For a structured approach to DS interviews, check out [The 0→1 Data Scientist Interview Playbook](https://www.amazon.com/dp/B0H1NWZB2R).

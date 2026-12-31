@@ -7,7 +7,7 @@ Credit: [Alexey Grigorev](https://github.com/alexeygrigorev) for the original re
 
 ## Books
 
-- [The 0→1 Data Scientist Interview Playbook](https://valenx.org/books/ds) - comprehensive DS interview preparation system based on 1,950+ job descriptions and 90+ real interview experiences
+- [The 0→1 Data Scientist Interview Playbook](https://www.amazon.com/dp/B0H1NWZB2R) - comprehensive DS interview preparation system based on 1,950+ job descriptions and 90+ real interview experiences
 - [Ace the Data Science Interview](https://www.acethedatascienceinterview.com/) - 201 practice questions covering SQL, statistics, ML, product sense, and case studies
 - [An Introduction to Statistical Learning](https://www.statlearning.com/) - free textbook covering core ML methods with intuition and R/Python code
 - [Practical Statistics for Data Scientists](https://www.oreilly.com/library/view/practical-statistics-for/9781492072935/) - statistical concepts with practical examples in Python and R
